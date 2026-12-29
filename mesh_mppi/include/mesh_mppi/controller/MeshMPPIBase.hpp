@@ -1,4 +1,4 @@
-#include <mbf_mesh_core/mesh_controller.h>
+#include <mbf_mesh_core/mesh_controller.hpp>
 #include <nav_msgs/msg/path.hpp>
 #include <rcl_interfaces/msg/set_parameters_result.hpp>
 #include <rclcpp/logger.hpp>

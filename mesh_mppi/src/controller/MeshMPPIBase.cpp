@@ -6,7 +6,7 @@
 
 #include <mbf_msgs/action/exe_path.hpp>
 
-#include <mesh_map/util.h>
+#include <mesh_map/util.hpp>
 
 #include <rcl_interfaces/msg/set_parameters_result.hpp>
 #include <rclcpp/logging.hpp>

@@ -3,7 +3,7 @@
 #include <mesh_mppi/Util.hpp>
 #include <mesh_mppi/types/State.hpp>
 
-#include <mesh_map/util.h>
+#include <mesh_map/util.hpp>
 #include <assert.h>
 
 #include <lvr2/algorithm/NormalAlgorithms.hpp>

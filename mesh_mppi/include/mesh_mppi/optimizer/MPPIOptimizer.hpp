@@ -6,7 +6,7 @@
 #include <mesh_mppi/Smoother.hpp>
 #include <mesh_mppi/optimizer/OptimizerBase.hpp>
 
-#include <mesh_map/mesh_map.h>
+#include <mesh_map/mesh_map.hpp>
 
 #include <std_msgs/msg/float32.hpp>
 

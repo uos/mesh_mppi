@@ -4,7 +4,7 @@
 #include <mesh_mppi/types/Line.hpp>
 #include <mesh_mppi/Error.hpp>
 
-#include <mesh_map/mesh_map.h>
+#include <mesh_map/mesh_map.hpp>
 
 #include <nav_msgs/msg/path.hpp>
 
