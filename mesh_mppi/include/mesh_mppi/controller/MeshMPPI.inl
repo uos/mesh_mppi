@@ -5,7 +5,7 @@
 
 #include <mbf_msgs/action/exe_path.hpp>
 
-#include <mesh_map/util.h>
+#include <mesh_map/util.hpp>
 
 namespace mesh_mppi
 {

@@ -1,5 +1,5 @@
 #include <gtest/gtest.h>
-#include <mesh_map/mesh_map.h>
+#include <mesh_map/mesh_map.hpp>
 
 #include <mesh_mppi/Model.hpp>
 #include <mesh_mppi/Util.hpp>
@@ -14,7 +14,7 @@
 #include <optional>
 #include <tf2_ros/transform_listener.h>
 
-#include <mesh_map/util.h>
+#include <mesh_map/util.hpp>
 
 using namespace mesh_mppi;
 

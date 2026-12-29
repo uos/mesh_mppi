@@ -2,7 +2,7 @@
 #include <mesh_mppi/scoring/XTECostFunction.hpp>
 #include <mesh_mppi/Util.hpp>
 
-#include <mesh_map/util.h>
+#include <mesh_map/util.hpp>
 
 using mesh_map::toVector;
 

@@ -1,6 +1,6 @@
 #pragma once
 
-#include <mesh_map/mesh_map.h>
+#include <mesh_map/mesh_map.hpp>
 
 namespace mesh_mppi
 {
